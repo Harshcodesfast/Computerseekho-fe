@@ -30,7 +30,7 @@ export default function StudentLogin() {
 console.log("Hi from user login")
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-vita-dark to-[#2a1a2e] flex items-center justify-center p-4">
+    <div className="min-h-screen bg-linear-to-br from-vita-dark to-[#2a1a2e] flex items-center justify-center p-4">
       <div className="w-full max-w-md">
         <div className="text-center mb-8">
           <div className="w-16 h-16 bg-vita-red rounded-2xl flex items-center justify-center mx-auto mb-4">
